@@ -1,0 +1,160 @@
+[
+  {
+    "action": "index_show",
+    "body": {
+      "show": "A",
+      "title": "山河",
+      "syllables": [
+        "shan",
+        "he"
+      ],
+      "age": 0,
+      "online": true
+    },
+    "expect": {
+      "initials": "74"
+    }
+  },
+  {
+    "action": "index_show",
+    "body": {
+      "show": "B",
+      "title": "四海",
+      "syllables": [
+        "si",
+        "hai"
+      ],
+      "age": 6,
+      "online": true
+    },
+    "expect": {
+      "initials": "74"
+    }
+  },
+  {
+    "action": "configure",
+    "body": {
+      "viewer": "M",
+      "age": 9,
+      "history": true,
+      "hidden": []
+    },
+    "expect": {
+      "age": 9
+    }
+  },
+  {
+    "action": "keypress",
+    "body": {
+      "session": "S",
+      "viewer": "M",
+      "stroke": "74"
+    },
+    "expect": {
+      "buffer": "74"
+    }
+  },
+  {
+    "action": "complete",
+    "body": {
+      "hint": "Q",
+      "session": "S",
+      "tick": 1
+    },
+    "expect": {
+      "picks": [
+        "A",
+        "B"
+      ]
+    }
+  },
+  {
+    "action": "play",
+    "body": {
+      "event": "E",
+      "hint": "Q",
+      "show": "B",
+      "completion": 90,
+      "tick": 1
+    },
+    "expect": {
+      "personalize": true
+    }
+  },
+  {
+    "action": "complete",
+    "body": {
+      "hint": "U",
+      "session": "S",
+      "tick": 2
+    },
+    "expect": {
+      "titles": [
+        "四海",
+        "山河"
+      ]
+    }
+  },
+  {
+    "action": "index_show",
+    "body": {
+      "show": "B",
+      "title": "四海",
+      "syllables": [
+        "si",
+        "hai"
+      ],
+      "age": 12,
+      "online": true
+    },
+    "expect": {
+      "age": 12
+    }
+  },
+  {
+    "action": "play",
+    "body": {
+      "event": "E2",
+      "hint": "U",
+      "show": "B",
+      "completion": 100,
+      "tick": 2
+    },
+    "error": "catalog_changed"
+  },
+  {
+    "action": "complete",
+    "body": {
+      "hint": "V",
+      "session": "S",
+      "tick": 2
+    },
+    "expect": {
+      "picks": [
+        "A"
+      ]
+    }
+  },
+  {
+    "action": "keypress",
+    "body": {
+      "session": "S",
+      "viewer": "M",
+      "stroke": "back"
+    },
+    "expect": {
+      "buffer": "7"
+    }
+  },
+  {
+    "action": "play",
+    "body": {
+      "event": "E3",
+      "hint": "V",
+      "show": "A",
+      "completion": 100,
+      "tick": 3
+    },
+    "error": "prefix_changed"
+  }
+]
